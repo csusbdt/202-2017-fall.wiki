@@ -1,3 +1,8 @@
+## Schedule of Course Topics
+
+* pointers
+*
+
 ## Overview
 
 This course covers object-oriented design with C++.
