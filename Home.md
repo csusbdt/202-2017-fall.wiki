@@ -1,7 +1,11 @@
 ## Schedule of Course Topics
 
 * pointers
-*
+* Linux command line
+* classes and objects
+* arrays
+* input/output
+
 
 ## Overview
 
