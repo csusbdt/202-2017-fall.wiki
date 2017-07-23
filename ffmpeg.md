@@ -158,6 +158,9 @@ See [gen_video_1](https://github.com/csusbdt/202-2017-fall/tree/master/gen_video
 for the use of the above command in a C++ program that generates a video with a simple animation.
 The following are possible experiments that can be developed from gen_video_1.
 
-* Read in an image and add it to the video.
-* Develop a means to render text in the video. (Can be done with a bitmap font.)
+* Use ffmpeg to read in an image and add it to the video.
 * Develop an Image class that can be used to load and store image data from the file system.
+
+Not sure about the following:
+
+* Develop a means to render text in the video. (Can be done with a bitmap font.)
