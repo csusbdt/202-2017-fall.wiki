@@ -167,4 +167,9 @@ The following are possible experiments that can be developed from gen_video_1.
 
 Not sure about the following:
 
-* Develop a means to render text in the video. (Can be done with a bitmap font.)
+__Develop a means to render text in the video.__
+
+See this [command line article](http://www.instructables.com/id/Add-text-to-images-with-Linux-convert-command/)
+for possible help with the assignment or directly access the [documentation on convert](https://www.lifewire.com/convert-linux-command-unix-command-4097060).
+
+Can also be done using bitmap fonts.
