@@ -1,5 +1,9 @@
 ## Overview
 
+This assignment relies on the use of ffmpeg to solve several problems given below.
+
+## Background
+
 Ffmpeg is a free and open source program that enables manipulation of video and audio data.
 See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
@@ -14,7 +18,7 @@ As another example, the following resizes a video from 1024x768 (the size of big
 
 ## Processing steps
 
-The general processing steps carried out by ffmpeg is illustrated as follows.
+The general processing steps carried out by ffmpeg are illustrated as follows.
 
 ~~~
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
