@@ -1,16 +1,28 @@
-Write a console program in C++ that generates a linkable list to the html files in a directory specified on the command line.  For example, suppose that directory _sam_ contains _cat.html_ and _dog.html_, the program would then write the following into a file named _index.html_.
+Write a console program in C++ that generates an index file that provides links to the html files in a directory.  To better understand this problem statement, consider that you have a folder named _animals_ that contains the following files:
+
+* cat.html
+* dog.html
+* horse.html
+* index.cpp
+* a.out
+
+The file a.out is generated from index.cpp.  When you run a.out from within the animals directory, it writes (or overwrites) a file named _index.html_ with the following contents.
 
 ~~~
 <ul>
 <li><a href="cat.html">cat</a></li>
 <li><a href="dog.html">dog</a></li>
+<li><a href="horse.html">horse</a></li>
 </ul>
 ~~~
 
+When you open this file in a browser, you can follow links to the 3 html csfiles in the animals folder. Notice that the program omits files that do not end with _.html_.
+
 To solve this problem, you need to get information from the operating system about the file system.
-Specifically, you need to get a list of file names for the specified directory. 
-One way to do this is to pipe in the output of running `ls dirname`.
-I used the following C++ language elements to do this.
+Specifically, you need to get a list of file names for a directory. 
+One way to do this is to pipe in the output of running `ls`.
+There are many different ways to write this program.
+The solution I devised used the following features from the C++ standard library.
 
 * popen (to run the ls command and establish pipe)
 * fscanf (for reading from the pipe)
@@ -18,4 +30,4 @@ I used the following C++ language elements to do this.
 * strcmp
 * fstream (for writing index.html)
 
-There are many ways to solve the problem; some of them do not include the above language elements.
+Do not look up a solution for this problem on the internet.  Instead, try to devise your own solution without looking at the solution provided by others.  Look for functions to use in [&lt;cstdio.h&gt;](http://www.cplusplus.com/reference/cstdio/) and in [&lt;fstream&gt;](http://www.cplusplus.com/reference/fstream/).
