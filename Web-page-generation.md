@@ -18,7 +18,7 @@ The file a.out is generated from index.cpp.  When you run a.out from within the 
 </ul>
 ~~~
 
-When you open this file in a browser, you can follow links to the 3 html csfiles in the animals folder. Notice that the program omits files that do not end with _.html_.
+When you open this file in a browser, you can follow links to the 3 html files in the animals folder. Notice that the program omits files that do not end with _.html_.
 
 To solve this problem, you need to get information from the operating system about the file system.
 Specifically, you need to get a list of file names for a directory. 
