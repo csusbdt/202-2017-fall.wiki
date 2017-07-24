@@ -1,4 +1,4 @@
-Problem: Write a console program in C++ that generates an index file that provides links to the html files in a directory.  
+__Problem:__ Write a console program in C++ that generates an index file that provides links to the html files in a directory.  
 
 To better understand this problem statement, consider that you have a folder named _animals_ that contains the following files:
 
