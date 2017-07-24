@@ -24,10 +24,15 @@ One way to do this is to pipe in the output of running `ls`.
 There are many different ways to write this program.
 The solution I devised used the following features from the C++ standard library.
 
+From [&lt;cstdio.h&gt;](http://www.cplusplus.com/reference/cstdio/):
+
 * popen (to run the ls command and establish pipe)
 * fscanf (for reading from the pipe)
 * strlen
 * strcmp
+
+From [&lt;fstream&gt;](http://www.cplusplus.com/reference/fstream/):
+
 * fstream (for writing index.html)
 
-Do not look up a solution for this problem on the internet.  Instead, try to devise your own solution without looking at the solution provided by others.  Look for functions to use in [&lt;cstdio.h&gt;](http://www.cplusplus.com/reference/cstdio/) and in [&lt;fstream&gt;](http://www.cplusplus.com/reference/fstream/).
+Do not look up a solution for this problem on the internet.  Instead, spend your energy becoming familiar with the input/output facilities in the standard library and doing lots of experiments.  Devise your own solution based on this research without looking at the solution provided by others.
