@@ -12,8 +12,10 @@ Specifically, you need to get a list of file names for the specified directory.
 One way to do this is to pipe in the output of running `ls dirname`.
 I used the following C++ language elements to do this.
 
-* popen
-* fscanf
+* popen (to run the ls command and establish pipe)
+* fscanf (for reading from the pipe)
 * strlen
-* strcmpr
-* fstream
+* strcmp
+* fstream (for writing index.html)
+
+There are many ways to solve the problem; some of them do not include the above language elements.
