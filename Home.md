@@ -10,6 +10,7 @@
 
 * [[Web page generation]]
 * [[Image loading]]
+* [[Image class]]
 
 ## Overview
 
