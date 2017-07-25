@@ -11,6 +11,7 @@
 * [[Web page generation]]
 * [[Image loading]]
 * [[Image class]]
+* [[Text class]]
 
 ## Overview
 
