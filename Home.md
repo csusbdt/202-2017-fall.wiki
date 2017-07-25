@@ -9,7 +9,7 @@
 ## Problems
 
 * [[Web page generation]]
-
+* [[Image loading]]
 
 ## Overview
 
