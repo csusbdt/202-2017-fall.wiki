@@ -160,16 +160,8 @@ data into.  If output.mp4 doesn't exist, it is created.  If it does exist, then 
 
 See [gen_video_1](https://github.com/csusbdt/202-2017-fall/tree/master/gen_video_1)
 for the use of the above command in a C++ program that generates a video with a simple animation.
-The following are possible experiments that can be developed from gen_video_1.
 
-* Use ffmpeg to read in an image and add it to the video.
-* Develop an Image class that can be used to load and store image data from the file system.
+Some additional resources:
 
-Not sure about the following:
+* [How can I crop a video with ffmpeg?](https://video.stackexchange.com/questions/4563/how-can-i-crop-a-video-with-ffmpeg)
 
-__Develop a means to render text in the video.__
-
-See this [command line article](http://www.instructables.com/id/Add-text-to-images-with-Linux-convert-command/)
-for possible help with the assignment or directly access the [documentation on convert](https://www.lifewire.com/convert-linux-command-unix-command-4097060).
-
-Can also be done using bitmap fonts.
