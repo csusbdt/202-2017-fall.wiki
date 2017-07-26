@@ -5,6 +5,8 @@
 * classes and objects
 * arrays
 * input/output
+* makefiles
+* Doxygen
 
 ## Problems
 
