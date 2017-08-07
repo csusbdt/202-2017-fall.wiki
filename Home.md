@@ -11,10 +11,10 @@
 ## Problems
 
 * [[Web page generation]]
-* [[Image loading]]
-* [[Image class]]
-* [[Text class]]
-* [[Linked list]]
+* [[Image loading]] -- will demonstrate something similar with SDL
+* [[Image class]] -- will demonstrate something similar with SDL
+* [[Text class]] 
+* [[Linked list]] -- will demonstrate implementation of a vector of int
 
 ## Overview
 
