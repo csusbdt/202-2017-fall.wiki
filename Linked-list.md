@@ -18,5 +18,5 @@ Develop automated tests for your linked list.  You should implement the followin
 * front() -- return a list iterator that points to the first element in the list
 * back() -- return a list iterator that points to the last element in the list
 
-See [Linked List](http://www.cplusplus.com/reference/list/list/] for a description of linked list from the standard library.
+See [Linked List](http://www.cplusplus.com/reference/list/list/) for a description of linked list from the standard library.
 
