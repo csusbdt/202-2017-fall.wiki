@@ -7,6 +7,7 @@
 * input/output
 * makefiles
 * Doxygen
+* sorting
 
 ## Problems
 
