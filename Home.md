@@ -16,8 +16,7 @@
 * [[Video generation]]
 * [[Image loading]] -- will demonstrate something similar with SDL
 * [[Image class]] -- will demonstrate something similar with SDL
-* [[Text class]] 
-* Generate an animated video from your code.  You video should include loaded images and text.
+* [[Text class]]
 
 ## Overview
 
