@@ -11,6 +11,7 @@
 
 ## Problems
 
+* [[Merge Sort]]
 * [[Web page generation]]
 * [[Linked list]] -- will demonstrate implementation of a binary search tree of int
 * [[Video generation]]
