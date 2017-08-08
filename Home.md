@@ -18,6 +18,7 @@
 * [[Image loading]] -- will demonstrate something similar with SDL
 * [[Image class]] -- will demonstrate something similar with SDL
 * [[Text class]]
+* [[Template Merge Sort]]
 
 ## Overview
 
