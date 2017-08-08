@@ -12,10 +12,11 @@
 ## Problems
 
 * [[Web page generation]]
+* [[Linked list]] -- will demonstrate implementation of a binary search tree of int
 * [[Image loading]] -- will demonstrate something similar with SDL
 * [[Image class]] -- will demonstrate something similar with SDL
 * [[Text class]] 
-* [[Linked list]] -- will demonstrate implementation of a binary search tree of int
+* Generate an animated video from your code.  You video shoud include loaded images and text.
 
 ## Overview
 
