@@ -29,6 +29,15 @@ You need to implement only the following functions.
 * push_front function
 * pop_back function
 * pop_front function
+* insert function
+* erase function
+
+For the erase function, you don't need to erase a range, just erase a single link pointed to by a list iterator.
+So you erase function would have the following signature:
+
+~~~
+ListIterator List::erase(ListIterator position)
+~~~
 
 Develop automated tests for your list implementation.
 
