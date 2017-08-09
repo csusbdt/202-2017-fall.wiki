@@ -30,6 +30,7 @@ Attendance in the weekly lab sessions is required.
 * Learn about sorting algorithms.
 * Learn how to use recursion.
 * Learn how to verify program correctness with test code.
+* Learn how to implement a doubly-linked list data structure.
 
 ## Assignments/Labs
 
