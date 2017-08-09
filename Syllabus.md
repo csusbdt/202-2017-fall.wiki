@@ -26,7 +26,6 @@ Attendance in the weekly lab sessions is required.
 * Learn how to write programs with an object-oriented design.
 * Learn how to read and write to pipes and binary files.
 * Learn how to write template functions and template classes.
-* Learn how to generate documentation with Doxygen.
 * Learn about sorting algorithms.
 * Learn how to use recursion.
 * Learn how to verify program correctness with test code.
