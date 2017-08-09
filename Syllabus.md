@@ -14,9 +14,14 @@ Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
 
 ## Course Format
 
-The course is centered around 9 programming problem assignments.  There is an assignment for each lab meeting except the last lab.  Each of the lab sessions starts with a quiz of the material covered in the previous week.  After the quiz, you can use the lab time to prepare for next week's quiz or you can work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
+The course is centered around a set of programming problem assignments related to course topics,
+which I will cover in lecture.  To get credit on the assignments, students need to meet with me 
+to answer questions about the work they submit and to demonstrate comprehension of course material.
 
-Attendance in the weekly lab sessions is required.  Before attending the lab session, you should study the corresponding lecture and reading material, which is available on the course website.
+If a student does not display sufficient familiarity with the code they submit,
+no credit or reduced credit will be given.
+
+Attendance in the weekly lab sessions is required.
 
 ## Course Goals
 
@@ -25,29 +30,29 @@ Attendance in the weekly lab sessions is required.  Before attending the lab ses
 
 ## Learning Objectives
 
-* Learn how to use the Linux command line interface.
-* Learn how to use flow control constructs.
-* Learn how to use functions.
-* Learn how to devise algorithms that solve computing problems.
-* Learn how to use arrays.
-* Learn how to create user-defined datatypes called classes.
+* Learn how to work from the Linux command line.
+* Learn how to use C++ pointers.
+* Learn how to write programs with an object-oriented design.
+* Learn how to read and write to pipes and binary files.
+* Learn how to write template functions and template classes.
+* Learn how to generate documentation with Doxygen.
+* Learn about sorting algorithms.
+* Learn how to use recursion.
 * Learn how to verify program correctness with test code.
 
 ## Assignments/Labs
 
-__DEADLINE:__ Lab assignments are due prior to the next lab session.
-
-In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
+In this course, you will complete a sequence of assignments. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
 
 __IMPORTANT:__ Programs submitted with compilation errors receive no credit.
 
 Programs that are incorrect or do not solve the stated problem will lose some or all points.
 
-Assignments that are submitted before the deadline are eligible to receive a full score. Assignments submitted within one week (7 days) after the deadline are eligible to receive a maximum of 75% of the point value of the assignment. Assignments submitted more that one week after the deadline will not be accepted.
+Assignments submitted late will receive reduced scores.
 
-Assignments can only be submitted once. After you are assigned a score for an assignment, it is final. Resubmission of assignments are not accepted.
+Resubmission of assignments is not acceptable.
 
-You should do the programming assignments on your own without copying code from other students or outside sources. Presenting the work of others as your own work is called plagiarism. If you commit plagiarism, you will receive no credit for the work.
+You should do the programming assignments on your own without copying code from other students or outside sources. Presenting the work of others as your own work is called plagiarism. If you commit plagiarism, you will receive no credit for the work.  You will need to answer questions about your work so that I can verify that you understand what you submit.
 
 Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality. Program readability will be evaluated according to the following set of criteria.
 
@@ -71,7 +76,7 @@ Writing a program to produce required behavior is not good enough for a full sco
 
 ## Grading
 
-Assignments, quizzes and final exam have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.
+Assignments, midterm and final exam have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
 
 |  Percent | Grade |
 |----------|-------|
