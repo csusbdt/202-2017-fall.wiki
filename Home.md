@@ -9,6 +9,8 @@
 * Doxygen
 * sorting
 
+* [[Syllabus]]
+
 ## Problems
 
 * [[Merge Sort]]
