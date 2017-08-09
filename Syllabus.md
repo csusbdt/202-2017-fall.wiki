@@ -14,19 +14,10 @@ Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
 
 ## Course Format
 
-The course is centered around a set of programming problem assignments related to course topics,
-which I will cover in lecture.  To get credit on the assignments, students need to meet with me 
-to answer questions about the work they submit and to demonstrate comprehension of course material.
-
-If a student does not display sufficient familiarity with the code they submit,
-no credit or reduced credit will be given.
-
+The course is centered around a set of programming problem assignments related to course learning objectives.
+To get credit on the assignments, students need to meet with me and successfully answer questions 
+about the work they submit.
 Attendance in the weekly lab sessions is required.
-
-## Course Goals
-
-* Students will learn how to write programs in the C++ language.
-* Students will improve computational thinking skills, which can be used to solve a wide range of problems.
 
 ## Learning Objectives
 
