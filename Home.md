@@ -1,15 +1,4 @@
-## Schedule of Course Topics
-
-* pointers
-* Linux command line
-* classes and objects
-* arrays
-* input/output
-* makefiles
-* Doxygen
-* sorting
-
-* [[Syllabus]]
+## [[Syllabus]]
 
 ## Problems
 
