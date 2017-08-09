@@ -8,7 +8,6 @@
 * [[Linked list]] -- will demonstrate implementation of a binary search tree of int
 * [[Video generation]]
 * [[Image loading]] -- will demonstrate something similar with SDL
-* [[Image class]] -- will demonstrate something similar with SDL
 * [[Text class]]
 
 ## Overview
