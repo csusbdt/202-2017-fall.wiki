@@ -71,8 +71,8 @@ Assignments, midterm and final exam have point values, which are shown on the co
 
 |  Percent | Grade |
 |----------|-------|
-| 95 - 100 | A     |
-| 90 - 94  | A-    |
+| 94 - 100 | A     |
+| 90 - 93  | A-    |
 | 87 - 89  | B+    |
 | 84 - 86  | B     |
 | 80 - 83  | B-    |
