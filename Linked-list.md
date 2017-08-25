@@ -7,7 +7,7 @@ Your implementation should include the following three classes:
 * ListIterator
 
 The C++ standard library already contains a doubly linked list that is implemented as a template class.
-Normally ,you would just use the built-in list class.
+Normally, you would just use the built-in list class.
 However, for the purpose of learning the C++ language and to prepare for the Data Structures course,
 you should develop your own implementation.
 But do not implement your list class as a template class to contain instances of an arbitrary data type; 
@@ -35,7 +35,10 @@ For the erase function, you don't need to erase a range, just erase a single lin
 So you erase function would have the following signature:
 
 ~~~
-ListIterator List::erase(ListIterator & position)
+Iterator List::erase(ListIterator position)
 ~~~
+
+The erase function returns an iterator that points to the link that came before the deleted link.
+If the resulting list is empty, then erase returns an end iterator.
 
 Develop automated tests for your list implementation. Test thoroughly.
