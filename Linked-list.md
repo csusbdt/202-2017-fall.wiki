@@ -18,27 +18,24 @@ See [Linked List](http://www.cplusplus.com/reference/list/list/) for a descripti
 You don't need to implement all the functions that belong to the list class from the standard library.
 You need to implement only the following functions.
 
-* constructor
-* destructor
-* assignment operator
-* size function
-* empty function
-* begin function
-* end function
-* push_back function
-* push_front function
-* pop_back function
-* pop_front function
-* insert function
-* erase function
+* constructor (initializes a new empty list)
+* destructor (deletes all links in the list)
+* size function (returns the number of links in the list)
+* empty function (returns true if the list contains no links)
+* begin function (returns an iterator pointing to the first link)
+* end function (returns an iterator set to nullptr)
+* push_back function (creates a new link and attaches to the end of the list)
+* push_front function (creates a new link and attaches to the front of the list)
+* pop_back function (removes the last link from the list and deletes it)
+* pop_front function (removes the first link from the list and deletes it)
+* insert function (inserts a new link in front of a given link)
+* erase function (removes a given link and deletes it)
 
 For the erase function, you don't need to erase a range, just erase a single link pointed to by a list iterator.
 So you erase function would have the following signature:
 
 ~~~
-ListIterator List::erase(ListIterator position)
+ListIterator List::erase(ListIterator & position)
 ~~~
 
-Develop automated tests for your list implementation.
-
-
+Develop automated tests for your list implementation. Test thoroughly.
