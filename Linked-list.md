@@ -20,14 +20,14 @@ You need to implement only the following functions.
 
 * constructor (initializes a new empty list)
 * destructor (deletes all links in the list)
-* size function (returns the number of links in the list)
 * empty function (returns true if the list contains no links)
-* begin function (returns an iterator pointing to the first link)
-* end function (returns an iterator set to nullptr)
 * push_back function (creates a new link and attaches to the end of the list)
+* size function (returns the number of links in the list)
 * push_front function (creates a new link and attaches to the front of the list)
 * pop_back function (removes the last link from the list and deletes it)
 * pop_front function (removes the first link from the list and deletes it)
+* begin function (returns an iterator pointing to the first link)
+* end function (returns an iterator set to nullptr)
 * insert function (inserts a new link in front of a given link)
 * erase function (removes a given link and deletes it)
 
