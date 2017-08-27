@@ -5,7 +5,8 @@ See this [command line article](http://www.instructables.com/id/Add-text-to-imag
 for possible help with the assignment or directly access the [documentation on convert](https://www.lifewire.com/convert-linux-command-unix-command-4097060).
 -->
 
-On Mac, you can generate bitmap fonts using [bmGlyph](https://www.bmglyph.com/).  On Windows, you can use [AngelCode's Bitmap Font Generator](http://www.angelcode.com/products/bmfont/).  You are free to use other methods of obtaining a bitmap font to experiment with.
+On Mac, you can generate bitmap fonts using [bmGlyph](https://www.bmglyph.com/).  On Windows, you can use [AngelCode's Bitmap Font Generator](http://www.angelcode.com/products/bmfont/).  You can use these programs to create a bitmap font or you can use another method of obtaining a bitmap font.  
 
-Your program needs to read in the image data for the bitmap font and the metadata that describes the location of glyphs in the image and their properties (width, kerning).
+A bitmap font should come in 2 files: an image file showing all the glyphs (characters) in the font and a metadata file containing the location of the glyphs in the image and also other properties such as width and kerning.
 
+Your program needs to read in the image data and the metadata and use this information to render text in a video that you generate.
