@@ -3,7 +3,7 @@ Course:           CSE 202 Introduction to Computer Science II
 School:           CSUSB
 Quarter:          Fall 2017
 Prerequisites:    CSE 201 with grade of C or better
-Lecture:          Monday/Wednesday 6:00 - 7:15, HP 125
+Lecture:          Monday/Wednesday 6:00 - 7:15 PM, HP 125
 Lab:              Monday 7:30 - 9:20 PM, JB 359
 Textbook:         No required text (Big C++ or other text is recommended)
 Website:          https://github.com/csusbdt/202-2017-fall/wiki
