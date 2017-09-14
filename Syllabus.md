@@ -9,7 +9,7 @@ Textbook:         No required text (Big C++ or other text is recommended)
 Website:          https://github.com/csusbdt/202-2017-fall/wiki
 Instructor:       Dr. David Turner
 Email:            "David Turner" <dturner@csusb.edu>
-Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
+Office hours:     Monday and Wednesday, 2:00 - 4:00
 Final Exam:       Wednesday, 6:00 - 7:50 PM, HP 125
 ~~~
 
