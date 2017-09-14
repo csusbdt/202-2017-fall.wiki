@@ -16,8 +16,8 @@ comparison operator.
 __Requirements:__
 
 * correct for all possible cases
-* automated test code using a class that you define
-* automated test code using int, double and string
 * automated test code for typical cases
 * automated test code for boundary cases
-
+* automated test code using double
+* automated test code using string
+* automated test code using a class that you define
