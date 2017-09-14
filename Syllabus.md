@@ -50,7 +50,7 @@ You should do the programming assignments on your own without copying code from 
 
 You will need to answer questions about your work so that I can verify that you understand what you submit.
 
-I will base your score on assignments on how well you understand what you submitted,
+I will base your score on the assignments on how well you understand what you submitted,
 how well you satisfy the requirements of the assignment and on the readability of your code.
 
 Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality.
@@ -75,6 +75,19 @@ I will evaluate the readability of your code according to the following set of c
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
 
 ## Grading
+
+| Final Letter Grade | Criteria |
+|--------------------|----------|
+| D                  | Complete ? |
+
+Merge Sort
+Template Merge Sort
+Web page generation
+Linked list
+Video generation
+Image loading
+Text class
+
 
 Assignments have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
 
