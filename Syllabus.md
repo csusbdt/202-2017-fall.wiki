@@ -16,9 +16,12 @@ Final Exam:       Wednesday, 6:00 - 7:50 PM, HP 125
 ## Course Format
 
 The course is centered around a set of programming problem assignments related to course learning objectives.
-To get credit on the assignments, students need to meet with me and successfully answer questions 
-about the work they submit.
-Attendance in the weekly lab sessions is required.
+To get credit on the assignments, students need to answer questions about the work they submit.
+I will base your score on assignments on how well you understand what you submitted and
+how well you satisfy the requirements of the assignment and on the readability of your code.
+(See the readability criteria below.)
+
+Attendance in lecture and labs is required.  If this is a problem, discuss with me at the start of the quarter.
 
 ## Learning Objectives
 
@@ -27,10 +30,10 @@ Attendance in the weekly lab sessions is required.
 * Learn how to write programs with an object-oriented design.
 * Learn how to read and write to pipes and binary files.
 * Learn how to write template functions and template classes.
-* Learn about sorting algorithms.
 * Learn how to use recursion.
 * Learn how to verify program correctness with test code.
 * Learn how to implement a doubly-linked list data structure.
+* Improve problem solving skills.
 
 ## Assignments/Labs
 
