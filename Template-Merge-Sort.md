@@ -9,3 +9,15 @@ template<class T> void merge_sort(vector<T> & v)
 
 Note: You can't substitute T with any class.  It can only be substituted
 by datatypes for which the less-than comparison operator is implemented.
+
+Your test code should include a test of a user-defined class for which you need to implement the less-than
+comparison operator.
+
+__Requirements:__
+
+* correct for all possible cases
+* automated test code using a class that you define
+* automated test code using int, double and string
+* automated test code for typical cases
+* automated test code for boundary cases
+
