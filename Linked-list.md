@@ -16,7 +16,7 @@ instead, implement it as an ordinary class to contain only ints.
 See [Linked List](http://www.cplusplus.com/reference/list/list/) for a description of linked list from the standard library.
 
 You don't need to implement all the functions that belong to the list class from the standard library.
-You need to implement only the following functions.
+You need to implement only the following functions for the List class.
 
 * constructor (initializes a new empty list)
 * destructor (deletes all links in the list)
@@ -41,4 +41,45 @@ Iterator List::erase(ListIterator position)
 The erase function returns an iterator that points to the link that came before the deleted link.
 If the resulting list is empty, then erase returns an end iterator.
 
+For the ListIterator class, you should implement the following functions.
+
+* constructor
+* prefix increment operator with the following signature
+
+~~~
+ListIterator & operator++()
+~~~
+
+For the Link class, you should implement the following functions.
+
+* constructor
+* dereference operator with the following signature
+
+~~~
+int & operator*()
+~~~
+
 Develop automated tests for your list implementation. Test thoroughly.
+
+__Requirements:__
+
+* correct for all possible cases
+* automated test code for typical cases
+* automated test code for boundary cases
+* relies on List, Link and ListIterator classes
+* List constructor 
+* List destructor 
+* List empty function 
+* List push_back function
+* List size function
+* List push_front function 
+* List pop_back function
+* List pop_front function
+* List begin function
+* List end function 
+* List insert function 
+* List erase function 
+* ListIterator constructor
+* ListIterator operator ++
+* Link constructor
+* Link operator *
