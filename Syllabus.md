@@ -17,9 +17,8 @@ Final Exam:       Wednesday, 6:00 - 7:50 PM, HP 125
 
 The course is centered around a set of programming problem assignments related to course learning objectives.
 To get credit on the assignments, students need to answer questions about the work they submit.
-I will base your score on assignments on how well you understand what you submitted and
+I will base your score on assignments on how well you understand what you submitted,
 how well you satisfy the requirements of the assignment and on the readability of your code.
-(See the readability criteria below.)
 
 Attendance in lecture and labs is required.  If this is a problem, discuss with me at the start of the quarter.
 
@@ -33,7 +32,7 @@ Attendance in lecture and labs is required.  If this is a problem, discuss with 
 * Learn how to use recursion.
 * Learn how to verify program correctness with test code.
 * Learn how to implement a doubly-linked list data structure.
-* Improve problem solving skills.
+* Improve computational problem solving skills.
 
 ## Assignments/Labs
 
@@ -47,9 +46,15 @@ Assignments submitted late will receive reduced credit.
 
 Resubmission of assignments is not acceptable.
 
-You should do the programming assignments on your own without copying code from other students or outside sources. Presenting the work of others as your own work is called plagiarism. If you commit plagiarism, you will receive no credit for the work.  You will need to answer questions about your work so that I can verify that you understand what you submit.
+You should do the programming assignments on your own without copying code from other students or outside sources. Presenting the work of others as your own work is called plagiarism. If you commit plagiarism, you will receive no credit for the work and I may report this to the Office of Student Conduct.
 
-Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality. Program readability will be evaluated according to the following set of criteria.
+You will need to answer questions about your work so that I can verify that you understand what you submit.
+
+I will base your score on assignments on how well you understand what you submitted,
+how well you satisfy the requirements of the assignment and on the readability of your code.
+
+Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality.
+I will evaluate the readability of your code according to the following set of criteria.
 
 ## Readability Criteria for Source Code
 
@@ -71,7 +76,7 @@ Writing a program to produce required behavior is not good enough for a full sco
 
 ## Grading
 
-Assignments, midterm and final exam have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
+Assignments have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
 
 |  Percent | Grade |
 |----------|-------|
