@@ -9,7 +9,7 @@ void merge_sort(vector<int> & v)
 
 __Requirements:__
 
-* relies on recursion
 * correct for all possible cases
-* automated test code with assertions for typical cases
+* automated test code for typical cases
 * automated test code for boundary cases
+* code relies on recursion
