@@ -7,7 +7,7 @@ Here is the function signature:
 void merge_sort(vector<int> & v)
 ~~~
 
-Requirements:
+__Requirements:__
 
 * relies on recursion
 * correct for all possible cases
