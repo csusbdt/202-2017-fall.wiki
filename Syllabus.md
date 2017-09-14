@@ -95,7 +95,7 @@ Assignments have point values, which are shown on the course schedule. Your perc
 
 ## Learning Outcomes
 
-This course is designed to contribute to the following learning outcomes.
+This course is designed to contribute to the following program-level learning outcomes.
 
 a) An ability to apply knowledge of computing and mathematics appropriate to the discipline. <br>
 b) An ability to analyze a problem, and identify and define the computing requirements appropriate to its solution.  <br>
