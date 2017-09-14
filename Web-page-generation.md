@@ -8,7 +8,9 @@ To better understand this problem statement, consider that you have a folder nam
 * index.cpp
 * a.out
 
-The file a.out is generated from index.cpp.  When you run a.out from within the animals directory, it writes (or overwrites) a file named _index.html_ with the following contents.
+Assume index.cpp compiles to a.out.
+When you run a.out from within the animals directory, 
+it writes (or overwrites) a file named _index.html_ with the following contents.
 
 ~~~
 <ul>
@@ -38,3 +40,10 @@ From [&lt;fstream&gt;](http://www.cplusplus.com/reference/fstream/):
 * fstream (for writing index.html)
 
 Do not look up a solution for this problem on the internet.  Instead, spend your energy becoming familiar with the input/output facilities in the standard library and doing lots of experiments.  Devise your own solution based on this research without looking at the solution provided by others.
+
+__Requirements:__
+
+* generates HTML page with links only to files in the current folder that end with _.html_
+* displays correctly in browser and the links work
+* provide a test directory with mix of files that end with .html and do not end with .html
+* program overwrites an existing index.html or creates index.html if it doesn't exist
