@@ -2,9 +2,10 @@
 
 ## Problems
 
-Idea: implement vector class.
-
-Need: inheritance problem
+Idea: 
+Implement vector class or array class.
+Use to demonstrate templates, inheritance and polymorphism.
+Add sort member function and compare to external sort template function.
 
 * [[Merge Sort]] -- will demonstrate Quick Sort in lecture
 * [[Template Merge Sort]] -- will demonstrate with Quick Sort
