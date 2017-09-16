@@ -2,6 +2,10 @@
 
 ## Problems
 
+Idea: implement vector class.
+
+Need: inheritance problem
+
 * [[Merge Sort]] -- will demonstrate Quick Sort in lecture
 * [[Template Merge Sort]] -- will demonstrate with Quick Sort
 * [[Web page generation]]
