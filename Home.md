@@ -7,6 +7,7 @@ Implement vector class or array class.
 Use to demonstrate templates, inheritance and polymorphism.
 Add sort member function and compare to external sort template function.
 
+* [[Array class]]
 * [[Merge Sort]] -- will demonstrate Quick Sort in lecture
 * [[Template Merge Sort]] -- will demonstrate with Quick Sort
 * [[Web page generation]]
