@@ -4,7 +4,18 @@ Develop a class named _IntArray_ to be used to store a fixed-size sequence of in
 The interface to the class should be as follows.
 
 ~~~
-TBA
+class IntArray {
+public: 
+        IntArray(int size);
+        ~IntArray();
+        int & operator[](int i) const;
+        int size() const;
+        void fill(int k);
+
+private:
+        int len;
+        int * data;
+};
 ~~~
 
 Provide an implementation of merge sort that relies on recursion.
