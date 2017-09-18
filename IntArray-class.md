@@ -25,9 +25,6 @@ Use the following main function to test your implementation.
 ~~~
 int main(int argc, char * args[]) {
         IntArray a(3);
-        assert(a[0] == 0);
-        assert(a[1] == 0);
-        assert(a[2] == 0);
         a[0] = 10;
         a[1] = 11;
         a[2] = 12;
