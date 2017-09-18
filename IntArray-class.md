@@ -18,7 +18,30 @@ private:
 };
 ~~~
 
+Use the following main function to test your implementation.
+
+~~~
+int main(int argc, char * args[]) {
+        IntArray a(3);
+        assert(a[0] == 0);
+        assert(a[1] == 0);
+        assert(a[2] == 0);
+        a[0] = 10;
+        a[1] = 11;
+        a[2] = 12;
+        assert(a[0] == 10);
+        assert(a[1] == 11);
+        assert(a[2] == 12);
+        assert(a.size() == 3);
+        a.fill(5);
+        assert(a[0] == 5);
+        assert(a[1] == 5);
+        assert(a[2] == 5);
+
+        cout &lt;&lt; "All tests passed." &lt;&lt; endl;
+}
+~~~
+
 __Requirements:__
 
-* correct for all possible cases
-* automated test code that tests each function
+* the supplied main function prints "All tests passed" for your implementation.
