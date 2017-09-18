@@ -11,6 +11,8 @@ public:
         int & operator[](int i) const;
         int size() const;
         void fill(int k);
+        int * begin();
+        int * end();
 
 private:
         int len;
@@ -37,6 +39,21 @@ int main(int argc, char * args[]) {
         assert(a[0] == 5);
         assert(a[1] == 5);
         assert(a[2] == 5);
+        a[0] = 3;
+        a[1] = 1;
+        a[2] = 2;
+        sort(a.begin(), a.end());
+        assert(a[0] == 1);
+        assert(a[1] == 2);
+        assert(a[2] == 3);
+        int * it = a.begin();
+        assert(*it == 1);
+        ++it;
+        assert(*it == 2);
+        ++it;
+        assert(*it == 3);
+        ++it;
+        assert(it == a.end());
 
         cout &lt;&lt; "All tests passed." &lt;&lt; endl;
 }
