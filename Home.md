@@ -1,5 +1,9 @@
 ## [[Syllabus]]
 
+## Notes
+
+* [[Pointers]]
+
 ## Problems
 
 Idea: 
