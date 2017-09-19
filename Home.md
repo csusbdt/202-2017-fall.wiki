@@ -5,6 +5,7 @@
 * Pointers
   * [What and where are the stack and heap?](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap)
   * [What does the C++ standard state the size of int, long type to be?](https://stackoverflow.com/questions/589575/what-does-the-c-standard-state-the-size-of-int-long-type-to-be)
+  * [sample code illustrating pointers](https://github.com/csusbdt/202-2017-fall/blob/master/pointers/main.cpp)
 
 ## Problems
 
