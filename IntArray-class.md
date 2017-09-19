@@ -52,7 +52,7 @@ int main(int argc, char * args[]) {
         ++it;
         assert(it == a.end());
 
-        cout &lt;&lt; "All tests passed." &lt;&lt; endl;
+        cout << "All tests passed." << endl;
 }
 ~~~
 
