@@ -2,7 +2,8 @@ Problem: Develop a means to render text in video from a bitmap font.  Your code 
 
 On Mac, you can generate bitmap fonts using [bmGlyph](https://www.bmglyph.com/).  On Windows, you can use [AngelCode's Bitmap Font Generator](http://www.angelcode.com/products/bmfont/).  You can use these programs to create a bitmap font or you can use another method of obtaining a bitmap font.
 
-[File format documentation for Anglecode font files](http://www.angelcode.com/products/bmfont/doc/file_format.html)
+* [File format documentation for Anglecode font files](http://www.angelcode.com/products/bmfont/doc/file_format.html)
+* [Table of ASCII codes](http://www.asciichars.com/_site_media/ascii/ascii-chars-landscape.pdf)
 
 A bitmap font should come in 2 files: an image file showing all the glyphs (characters) in the font and a metadata file containing the location of the glyphs in the image and kerning adjustments for specific character pairs.
 
