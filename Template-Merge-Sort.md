@@ -15,9 +15,10 @@ comparison operator.
 
 __Requirements:__
 
-* correct for all possible cases
-* automated test code for typical cases
-* automated test code for boundary cases
-* automated test code using double
-* automated test code using string
-* automated test code using a class that you define
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The program runs correctly for all possible cases.
+* The project includes automated test code for typical cases.
+* The project includes automated test code for boundary cases.
+* The project includes automated test code using double.
+* The project includes automated test code using string.
+* The project includes automated test code using a class that you define.
