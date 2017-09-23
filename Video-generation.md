@@ -12,3 +12,6 @@ __Requirements:__
 * The resulting program generates a video of a rectangle moving across screen.
 * The code should follow an object-oriented design.
 * The code relies on a Rectangle class to render the moving rectangle.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
