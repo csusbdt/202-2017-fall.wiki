@@ -1,6 +1,7 @@
 ## Reading
 
 * [[Syllabus]]
+* [Git tutorial](https://try.github.io/levels/1/challenges/1)
 * [cplusplus.com](http://cplusplus.com/)
 * Pointers
   * [What and where are the stack and heap?](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap)
