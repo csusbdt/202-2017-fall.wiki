@@ -10,10 +10,6 @@
 
 ## Problems
 
-Idea: 
-Implement vector class or array class.
-Use to demonstrate templates, inheritance and polymorphism.
-
 * [[IntArray class]]
 * [[Array class]]
 * [[Merge Sort]] -- will demonstrate Quick Sort in lecture
