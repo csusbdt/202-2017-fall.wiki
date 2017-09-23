@@ -15,7 +15,7 @@ Your program needs to read in the image data and the metadata and use this infor
 
 __Requirements:__
 
-* The code satisfies readability criteria. (See [[Sylabus]].)
+* The code satisfies readability criteria. (See [[Syllabus]].)
 * The resulting program generates a video that includes text.
 * The test environment includes a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion), which is rendered as proportional font.
 * The program applies [kerning](https://en.wikipedia.org/wiki/Kerning) to adjust character positions.
