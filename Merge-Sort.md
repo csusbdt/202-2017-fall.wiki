@@ -9,7 +9,8 @@ void merge_sort(vector<int> & v)
 
 __Requirements:__
 
-* correct for all possible cases
-* automated test code for typical cases
-* automated test code for boundary cases
-* code relies on recursion
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The program runs correctly for all possible cases.
+* The project includes automated test code for typical cases.
+* The project includes automated test code for boundary cases
+* The code relies on recursion.
