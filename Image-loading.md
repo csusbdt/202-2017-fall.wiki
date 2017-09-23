@@ -15,3 +15,6 @@ __Requirements:__
 * The resulting program generates a video of an image moving across screen.
 * The code follows an object-oriented design.
 * The code relies on an Image class to load and render the moving image.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
