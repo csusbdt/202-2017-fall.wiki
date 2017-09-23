@@ -5,13 +5,32 @@ Quarter:          Fall 2017
 Prerequisites:    CSE 201 with grade of C or better
 Lecture:          Monday/Wednesday 6:00 - 7:15 PM, HP 125
 Lab:              Monday 7:30 - 9:20 PM, JB 359
-Textbook:         No required text (Big C++ or other text is recommended)
 Website:          https://github.com/csusbdt/202-2017-fall/wiki
 Instructor:       Dr. David Turner
 Email:            "David Turner" <dturner@csusb.edu>
 Office hours:     Monday and Wednesday, 2:00 - 4:00
 Final Exam:       Wednesday, 6:00 - 7:50 PM, HP 125
 ~~~
+
+## Textbook
+
+The focus of the course is on learning a computer language called C++.
+In addition to the notes given in lecture and posted on this site, you will also need to refer to
+other sources of information about C++.
+
+If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good.
+However, there are many alternatives so if you already own a textbook covering C++ that you are satisfied with,
+use that.
+
+Whether you have a hardcopy text or not,
+I recommend [http://www.cplusplus.com/](http://www.cplusplus.com/)
+for documentation on the C++ language.
+There are valid alternatives so feel free to search for others.
+
+Also, [Stackoverflow](https://stackoverflow.com/) is an online resource widely 
+used by computer programmers to get answers to technical questions.
+It contains a lot of material on the C++ language.
+This site may come in handy for you at some point.
 
 ## Course Format
 
