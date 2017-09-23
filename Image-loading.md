@@ -8,3 +8,9 @@ To solve this problem, I used the following from the C++ standard library.
 * fopen
 
 Use an object-oriented design.  Develop an Image class that can be used to load image data from the file system and render into video frames.
+
+__Requirements:__
+
+* resulting program generates a video with an image moving across screen
+* code should follow an object-oriented design
+* code relies on an Image class to load and render the moving image
