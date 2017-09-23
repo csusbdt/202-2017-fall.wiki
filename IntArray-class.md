@@ -56,7 +56,14 @@ int main(int argc, char * args[]) {
 }
 ~~~
 
+Maintain your code in a GitHub repository.
+Include a _.gitignore_ file to keep derived files (such as a.out) 
+and other unnecessary files (such as .DS_Store) out of the repository.
+
 __Requirements:__
 
 * The code satisfies the course readability criteria. (See [[Syllabus]].)
 * The supplied main function prints "All tests passed" for your implementation.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
