@@ -70,4 +70,7 @@ __Requirements:__
 * The code is organized into List, Link and ListIterator classes.
 * The code includes implementations of the functions given above.
 * The test code tests every function.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
 
