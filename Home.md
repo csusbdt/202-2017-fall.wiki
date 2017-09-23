@@ -10,7 +10,8 @@
 
 ## Problems
 
-|-------------------------|--|
+| Problem                 | Notes |
+|-------------------------|-------|
 | [[IntArray class]]      | |
 | [[Array class]]         | |
 | [[Merge Sort]]          | will demonstrate Quick Sort in lecture |
