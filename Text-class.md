@@ -21,3 +21,6 @@ __Requirements:__
 * The program renders the text in a proportional font.
 * The program applies kerning to adjust character positions.
 * The code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
