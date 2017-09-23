@@ -6,6 +6,7 @@ Develop test code that depends on storing instances of another class that you de
 
 __Requirements:__
 
-* correct for all possible cases
-* automated test code that tests each function
-* test code depends on another class that you define
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* Program runs correctly for all possible cases.
+* The project includes automated test code that tests each function.
+* The test code uses another class that you define.
