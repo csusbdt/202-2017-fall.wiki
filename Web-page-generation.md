@@ -43,7 +43,10 @@ Do not look up a solution for this problem on the internet.  Instead, spend your
 
 __Requirements:__
 
-* generates HTML page with links only to files in the current folder that end with _.html_
-* displays correctly in browser and the links work
-* provide a test directory with mix of files that end with .html and do not end with .html
-* program overwrites an existing index.html or creates index.html if it doesn't exist
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The program runs correctly for all possible cases.
+* The program generates links only to files in the current folder that end with _.html_
+* The resulting HTML file displays correctly in browser and the links work.
+* The project includes a test directory with a mix of files that end with and do not end with _.html_.
+* If index.html exists in the current folder, the program overwrites it.
+* If index.html doesn't exist in the current folder, the program creates it.
