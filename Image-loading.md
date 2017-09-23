@@ -11,6 +11,7 @@ Use an object-oriented design.  Develop an Image class that can be used to load 
 
 __Requirements:__
 
-* resulting program generates a video with an image moving across screen
-* code should follow an object-oriented design
-* code relies on an Image class to load and render the moving image
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The resulting program generates a video of an image moving across screen.
+* The code follows an object-oriented design.
+* The code relies on an Image class to load and render the moving image.
