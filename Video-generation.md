@@ -5,3 +5,9 @@ To solve this problem, read [[ffmpeg]] and study the [gen_video_1](https://githu
 The program gen_video_1 does not have an object-oriented design.
 However, your implementation should follow an object-oriented design.
 In particular, define a Rectangle class and use it to draw moving rectangles into the video frames.
+
+__Requirements:__
+
+* resulting program generates a video with rectangle moving across screen
+* code should follow an object-oriented design
+* code relies on a Rectangle class to render the moving rectangle
