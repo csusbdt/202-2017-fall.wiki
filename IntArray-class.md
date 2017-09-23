@@ -58,4 +58,5 @@ int main(int argc, char * args[]) {
 
 __Requirements:__
 
-* the supplied main function prints "All tests passed" for your implementation.
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The supplied main function prints "All tests passed" for your implementation.
