@@ -63,23 +63,11 @@ Develop automated tests for your list implementation. Test thoroughly.
 
 __Requirements:__
 
-* correct for all possible cases
-* automated test code for typical cases
-* automated test code for boundary cases
-* relies on List, Link and ListIterator classes
-* List constructor 
-* List destructor 
-* List empty function 
-* List push_back function
-* List size function
-* List push_front function 
-* List pop_back function
-* List pop_front function
-* List begin function
-* List end function 
-* List insert function 
-* List erase function 
-* ListIterator constructor
-* ListIterator operator ++
-* Link constructor
-* Link operator *
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The program runs correctly for all possible cases.
+* The project includes automated test code for typical cases.
+* The project includes automated test code for boundary cases.
+* The code is organized into List, Link and ListIterator classes.
+* The code includes implementations of the functions given above.
+* The test code tests every function.
+
