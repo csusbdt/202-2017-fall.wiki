@@ -8,6 +8,7 @@ In particular, define a Rectangle class and use it to draw moving rectangles int
 
 __Requirements:__
 
-* resulting program generates a video with rectangle moving across screen
-* code should follow an object-oriented design
-* code relies on a Rectangle class to render the moving rectangle
+* The code satisfies the course readability criteria. (See [[Syllabus]].)
+* The resulting program generates a video of a rectangle moving across screen.
+* The code should follow an object-oriented design.
+* The code relies on a Rectangle class to render the moving rectangle.
