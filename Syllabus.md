@@ -53,10 +53,16 @@ Attendance in lecture and labs is required.  If this is a problem, discuss with 
 * Learn how to verify program correctness with test code.
 * Learn how to implement a doubly-linked list data structure.
 * Improve computational problem solving skills.
+* Learn how to use the Git version control system.
 
 ## Assignments/Labs
 
 In this course, you will complete a sequence of assignments. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
+
+You should maintain your code in [GitHub](https://github.com/).
+Maintain a separate repository for each assignment.
+Add me as a collaborator so I can check out your code and commit changes to it;
+my GitHub id is _csusbdt_.
 
 Programs submitted with compilation errors receive no credit.
 
