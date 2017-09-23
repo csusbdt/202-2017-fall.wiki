@@ -15,8 +15,8 @@ Your program needs to read in the image data and the metadata and use this infor
 
 __Requirements:__
 
-* Code satisfies readability criteria. (See [[Sylabus]].)
-* Resulting program generates a video that includes text.
-* Uses a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion) and not a monospaced font.
-* Applies [kerning](https://en.wikipedia.org/wiki/Kerning) to adjust character positions.
-* Code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
+* The code satisfies readability criteria. (See [[Sylabus]].)
+* The resulting program generates a video that includes text.
+* The test environment includes a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion), which is rendered as proportional font.
+* The program applies [kerning](https://en.wikipedia.org/wiki/Kerning) to adjust character positions.
+* The code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
