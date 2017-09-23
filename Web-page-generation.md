@@ -30,7 +30,7 @@ The solution I devised used the following features from the C++ standard library
 
 From [&lt;cstdio.h&gt;](http://www.cplusplus.com/reference/cstdio/):
 
-* popen (to run the ls command and establish pipe)
+* popen (to run the ls command and obtain its output through an input stream)
 * fscanf (for reading from the pipe)
 * strlen
 * strcmp
