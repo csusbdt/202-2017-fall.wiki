@@ -11,11 +11,12 @@ Use the following two resources to understand the contents of the file with exte
 * [File format documentation for Anglecode font files](http://www.angelcode.com/products/bmfont/doc/file_format.html)
 * [Table of ASCII codes](http://www.asciichars.com/_site_media/ascii/ascii-chars-landscape.pdf)
 
-Your program needs to read in the image data and the metadata and use this information to render text in a video that you generate.
+Your program needs to read in the image data and the metadata and use this information to render text in a video that you generate.  The text should be in a proportional font with kerning.
 
 __Requirements:__
 
-* resulting program generates a video that includes text 
-* uses a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion) and not a monospaced font
-* applies [kerning](https://en.wikipedia.org/wiki/Kerning) to adjust character positions
-* code should follow an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
+* Code satisfies readability criteria. (See [[Sylabus]].)
+* Resulting program generates a video that includes text.
+* Uses a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion) and not a monospaced font.
+* Applies [kerning](https://en.wikipedia.org/wiki/Kerning) to adjust character positions.
+* Code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
