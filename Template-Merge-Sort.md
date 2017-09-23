@@ -22,3 +22,6 @@ __Requirements:__
 * The project includes automated test code using double.
 * The project includes automated test code using string.
 * The project includes automated test code using a class that you define.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
