@@ -10,3 +10,6 @@ __Requirements:__
 * Program runs correctly for all possible cases.
 * The project includes automated test code that tests each function.
 * The test code uses another class that you define.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
