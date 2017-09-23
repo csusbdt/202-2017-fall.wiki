@@ -37,7 +37,7 @@ This site may come in handy for you at some point.
 The course is centered around a set of programming problem assignments related to course learning objectives.
 To get credit on the assignments, students need to answer questions about the work they submit.
 I will base your score on assignments on how well you understand what you submitted,
-how well you satisfy the requirements of the assignment and on the readability of your code.
+how well you satisfy the requirements of the assignment.
 
 Attendance in lecture and labs is required.  If this is a problem, discuss with me at the start of the quarter.
 
@@ -46,6 +46,7 @@ Attendance in lecture and labs is required.  If this is a problem, discuss with 
 * Learn how to work from the Linux command line.
 * Learn how to use C++ pointers.
 * Learn how to write programs with an object-oriented design.
+* Learn how to use inheritance and polymorphism.
 * Learn how to read and write to pipes and binary files.
 * Learn how to write template functions and template classes.
 * Learn how to use recursion.
