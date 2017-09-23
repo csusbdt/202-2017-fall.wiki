@@ -50,3 +50,6 @@ __Requirements:__
 * The project includes a test directory with a mix of files that end with and do not end with _.html_.
 * If index.html exists in the current folder, the program overwrites it.
 * If index.html doesn't exist in the current folder, the program creates it.
+* Project files are in a GitHub repository.
+* The repository contains no derived files such as _a.out_ or
+other unnecessary files such as _.DS_Store_.
