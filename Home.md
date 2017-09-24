@@ -12,7 +12,7 @@
 
 | Problem                 | % of grade | Notes |
 |-------------------------|------------|-------|
-| [[IntArray class]]      | 10% | will demonstrate Git<br>will demonstrate classes |
+| [[IntArray class]]      | 10% | will demonstrate Git<br>will demonstrate an IntStack class |
 | [[Array class]]         | 10% | need to add inheritance and polymorphism in some way |
 | [[Merge Sort]]          | 10% | will demonstrate Quick Sort |
 | [[Template Merge Sort]] | 10% | will demonstrate with Quick Sort |
