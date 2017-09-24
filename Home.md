@@ -10,14 +10,14 @@
 
 ## Problems
 
-| Problem                 | % of grade | Notes |
-|-------------------------|------------|-------|
-| [[IntArray class]]      | 10% | will demonstrate Git<br>will demonstrate an IntStack class |
-| [[Array class]]         | 10% | need to add inheritance and polymorphism in some way |
-| [[Merge Sort]]          | 10% | will demonstrate Quick Sort |
-| [[Template Merge Sort]] | 10% | will demonstrate with Quick Sort |
-| [[Linked list]]         | 15% | will demonstrate a binary search tree of int |
-| [[Web page generation]] | 10% | |
-| [[Video generation]]    | 10% | will discuss ffmpeg and gen_video_1 in lecture |
-| [[Image loading]]       | 10% | will demonstrate something similar with SDL<br>TODO: add inheritance and polymorphism |
-| [[Text class]]          | 15% | use a bitmap font |
+| Problem                 | % of grade |    Notes                                                   |
+|-------------------------|------------|------------------------------------------------------------|
+| [[IntArray class]]      |     10%    | will demonstrate Git<br>will demonstrate an IntStack class |
+| [[Array class]]         |     10%    | will demonstrate a Stack template class                    |
+| [[Merge Sort]]          |     10%    | will demonstrate Quick Sort                                |
+| [[Template Merge Sort]] |     10%    | will demonstrate template Quick Sort                       |
+| [[Linked list]]         |     15%    | will demonstrate a binary search tree of int               |
+| [[Web page generation]] |     10%    | will discuss popen                                         |
+| [[Video generation]]    |     10%    | will discuss ffmpeg and gen_video_1                        |
+| [[Image loading]]       |     10%    | will demonstrate something similar with SDL<br>TODO: add inheritance and polymorphism |
+| [[Text class]]          |     15%    | use a bitmap font                                          |
