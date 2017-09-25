@@ -13,12 +13,12 @@
 
 | Problem                 | % of grade |    Notes                                                   |
 |-------------------------|------------|------------------------------------------------------------|
-| [[IntArray class]]      |     10%    | will demonstrate Git<br>will demonstrate an IntStack class |
-| [[Array class]]         |     10%    | will demonstrate a Stack template class                    |
-| [[Merge Sort]]          |     10%    | will demonstrate Quick Sort                                |
-| [[Template Merge Sort]] |     10%    | will demonstrate template Quick Sort                       |
-| [[Linked list]]         |     15%    | will demonstrate a binary search tree of int               |
-| [[Web page generation]] |     10%    | will discuss popen                                         |
-| [[Video generation]]    |     10%    | will discuss ffmpeg and gen_video_1<br>will demonstrate image class with SDL |
-| [[Image loading]]       |     10%    | will demonstrate something similar with SDL<br>TODO: add inheritance and polymorphism |
+| [[IntArray class]]      |     10%    | lecture: Git, pointers, IntStack class                     |
+| [[Array class]]         |     10%    | lecture: Stack template class                              |
+| [[Merge Sort]]          |     10%    | lecture: Quick Sort                                        |
+| [[Template Merge Sort]] |     10%    | lecture: template Quick Sort                               |
+| [[Linked list]]         |     15%    | lecture: binary search tree                                |
+| [[Web page generation]] |     10%    | lecture popen                                              |
+| [[Video generation]]    |     10%    | lecture: ffmpeg, gen_video_1, Rectangle class with SDL     |
+| [[Image loading]]       |     10%    | lecture: Image class with SDL, inheritance and polymorphism |
 | [[Text class]]          |     15%    |                                                            |
