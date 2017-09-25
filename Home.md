@@ -21,4 +21,4 @@
 | [[Web page generation]] |     10%    | will discuss popen                                         |
 | [[Video generation]]    |     10%    | will discuss ffmpeg and gen_video_1<br>will demonstrate image class with SDL |
 | [[Image loading]]       |     10%    | will demonstrate something similar with SDL<br>TODO: add inheritance and polymorphism |
-| [[Text class]]          |     15%    | use a bitmap font                                          |
+| [[Text class]]          |     15%    |                                                            |
