@@ -51,7 +51,7 @@ The remainder of this page includes additional functionality that I commonly use
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
 | x       | delete character | x<br>3x   | cuts 1 character into memory<br>cuts 3 characters into memory |
-| d<space>| delete character | d<space>  | same as x command |
+| d&lt;space>| delete character | d<space>  | same as x command |
 | dw      | delete word      | dw<br>2dw | cuts 1 word into memory<br>cuts 2 words into memory           |
 | dd      | delete line | dd<br>4dd | cuts one line into memory<br>cuts 4 lines into memory |
 | y<space>| yank character | y<space>  | copies 1 character into memory |
