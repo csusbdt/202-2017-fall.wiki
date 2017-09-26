@@ -1,0 +1,21 @@
+## Unix Screen Utility
+
+Because I like to use the Unix screen utility when I work, I installed it with the following command.
+
+    sudo apt-get install screen
+
+Then I created _~/.screenrc_ with the following contents to skip screen's intro message.
+
+    startup_message off
+
+Here are the screen commands I use:
+
+command        | description
+---------------|-------------
+screen         | Type in _screen_ in the console to start a screen session.
+exit           | Exit a screen instance.  When you exit all screen instances, the screen program exits and your screen session is over. You should always cleanly exit all your screen instances when you want to stop working unless you want to keep a session going to resume later.
+CTR-A <br> C   | Create a screen instance.
+CTR-A spacebar | Switch to next screen instance.
+screen -d      | Detach a screen session.
+screen -r      | Resume a detached screen session.
+screen -dr     | Detach and resume a screen session. This is needed in case you didn't exit a screen session cleanly.
