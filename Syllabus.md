@@ -102,20 +102,7 @@ I will evaluate the readability of your code according to the following set of c
 
 ## Grading
 
-| Final Letter Grade | Criteria |
-|--------------------|----------|
-| D                  | Complete ? |
-
-Merge Sort
-Template Merge Sort
-Web page generation
-Linked list
-Video generation
-Image loading
-Text class
-
-
-Assignments have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
+Assignments have percentage scores, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
 
 |  Percent | Grade |
 |----------|-------|
