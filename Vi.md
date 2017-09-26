@@ -36,7 +36,7 @@ The following table summarizes the basic functionality covered to this point.
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
 | i       | insert | x<br>3x   | deletes 1 character<br>deletes 3 characters |
-| &lt;esc | escape | esc | returns to command mode if you are in insert mode |
+| &lt;esc>| escape | esc | returns to command mode if you are in insert mode |
 | :w      | write  | :w | writes changes to file system |
 | :q      | quit   | :q | quits vi if there are no pending changes |
 | :wq     | write and quit | :wq | writes changes to file system and quits vi |
