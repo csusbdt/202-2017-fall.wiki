@@ -22,7 +22,7 @@ so there is nothing to install
 To install Git on Mac OS X and Windows, download the Git installer
 from [the Git website](http://git-scm.com/) and install.
 
-__IMPORTANT: if you are working under Windows, then you should run 
+> __IMPORTANT: if you are working under Windows, then you should run 
 the commands described in this document using the Git Bash shell
 and not the command prompt that is built into Windows.__
 
