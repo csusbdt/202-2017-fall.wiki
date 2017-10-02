@@ -32,7 +32,7 @@ Array<Animal *> a;
 In your test code, call the speak function through an animal pointer.
 
 ~~~
-cout << a[2]->speak(); // Prints "meow" or "bark".
+cout << a[2]->speak();  // Prints "meow" or "bark".
 ~~~
 
 __Requirements:__
@@ -40,7 +40,6 @@ __Requirements:__
 * The code satisfies the course readability criteria. (See [[Syllabus]].)
 * Program runs correctly for all possible cases.
 * The project includes automated test code that tests each function.
-* The test code uses another class that you define.
+* The test code uses `Array<Animal *>` to store pointers to Cat and Dog instances and calls a _speak_ function to illustrate inheritance and polymorphism.
 * Project files are in a GitHub repository.
-* The repository contains no derived files such as _a.out_ or
-other unnecessary files such as _.DS_Store_.
+* The repository contains no derived files such as _a.out_ or other unnecessary files such as _.DS_Store_.
