@@ -4,7 +4,7 @@ Develop a template class named _Array_ to be used to store a fixed-size sequence
 This is a generalization of the IntArray class you implemented already.
 
 Develop test code that illustrates subclassing and polymorphism.
-Do this by defining the following three classes.
+Do this by defining and using the following three classes.
 
 ~~~
 class Animal {
