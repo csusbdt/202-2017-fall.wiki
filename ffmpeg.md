@@ -9,7 +9,10 @@ See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
 The following command illustrates one way to convert a wav file to an mp3 file.
 
-    ffmpeg -i song.wav song.mp3
+    ffmpeg -i song.wav -write_xing 0 song.mp3
+
+> The argument `-write_xing 0` is needed at the moment for mp3 files to get the correct duration under OS X.
+See [ffmpeg issue #2697](https://trac.ffmpeg.org/ticket/2697).
 
 As another example, the following resizes a video from 1024x768 (the size of big.mp4) to 256x192
 (the resulting size of small.mp4).
