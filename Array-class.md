@@ -2,7 +2,38 @@ __Problem:__ Generalize the IntArray class so that it is a template class Array<
 
 Develop a template class named _Array_ to be used to store a fixed-size sequence of objects of type _T_.
 This is a generalization of the IntArray class you implemented already.
-Develop test code that depends on storing instances of another class that you define.
+
+Develop test code that illustrates subclassing and polymorphism.
+Do this by defining the following three classes.
+
+~~~
+class Animal {
+public:
+    virtual string speak() const = 0;
+};
+
+class Cat : public Animal {
+public: 
+        virtual string speak() const;
+};
+
+class Dog : public Animal {
+public: 
+        virtual string speak() const;
+};
+~~~
+
+Then create an Array of animal pointer for testing.
+
+~~~
+Array<Animal *> a;
+~~~
+
+In your test code, call the speak function through an animal pointer.
+
+~~~
+cout << a[2]->speak(); // Prints "meow" or "bark".
+~~~
 
 __Requirements:__
 
