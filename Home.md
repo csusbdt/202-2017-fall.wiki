@@ -9,6 +9,7 @@
   * [What does the C++ standard state the size of int, long type to be?](https://stackoverflow.com/questions/589575/what-does-the-c-standard-state-the-size-of-int-long-type-to-be)
   * [sample code illustrating pointers](https://github.com/csusbdt/202-2017-fall/blob/master/pointers/main.cpp)
 * [[Vi]]
+* Extra optional reading: [Static and Dynamic Libraries](https://pewpewthespells.com/blog/static_and_dynamic_libraries.html)
 
 ## Problems
 
