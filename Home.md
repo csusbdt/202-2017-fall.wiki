@@ -12,14 +12,14 @@
 
 ## Problems
 
-| Problem                 | % of grade |    Notes                                                    |
-|-------------------------|------------|-------------------------------------------------------------|
-| [[IntArray class]]      |     10%    | lecture: Git, pointers, IntStack class                      |
-| [[Array class]]         |     10%    | lecture: Stack template class,<br>interfaces as alternative to templates |
-| [[Merge Sort]]          |     10%    | lecture: Quick Sort                                         |
-| [[Template Merge Sort]] |     10%    | lecture: template Quick Sort                                |
-| [[Linked list]]         |     15%    | lecture: binary search tree                                 |
-| [[Web page generation]] |     10%    | lecture: popen                                              |
-| [[Video generation]]    |     10%    | lecture: ffmpeg, gen_video_1, Rectangle class with SDL      |
-| [[Image loading]]       |     10%    | lecture: Image class with SDL, inheritance and polymorphism |
-| [[Text class]]          |     15%    |                                                             |
+| Problem                 | % of grade |    Notes                                                       |
+|-------------------------|------------|----------------------------------------------------------------|
+| [[IntArray class]]      |     10%    | lecture: Git, pointers, IntStack class                         |
+| [[Array class]]         |     10%    | lecture: Stack template class,<br>inheritance and polymorphism |
+| [[Merge Sort]]          |     10%    | lecture: Quick Sort                                            |
+| [[Template Merge Sort]] |     10%    | lecture: template Quick Sort                                   |
+| [[Linked list]]         |     15%    | lecture: binary search tree                                    |
+| [[Web page generation]] |     10%    | lecture: popen                                                 |
+| [[Video generation]]    |     10%    | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
+| [[Image loading]]       |     10%    | lecture: Image class with SDL, inheritance and polymorphism    |
+| [[Text class]]          |     15%    |                                                                |
