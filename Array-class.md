@@ -32,7 +32,7 @@ Array<Animal *> a;
 In your test code, call the speak function through an animal pointer.
 
 ~~~
-cout << a[2]->speak();  // Prints "meow" or "bark".
+cout << a[2]->speak() << endl;  // Prints "meow" or "woof".
 ~~~
 
 __Requirements:__
