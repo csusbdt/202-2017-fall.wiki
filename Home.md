@@ -15,7 +15,7 @@
 | Problem                 | % of grade |    Notes                                                       |
 |-------------------------|------------|----------------------------------------------------------------|
 | [[IntArray class]]      |     10%    | lecture: Git, pointers, IntStack class                         |
-| [[Array class]]         |     10%    | lecture: Stack template class,<br>inheritance and polymorphism |
+| [[Array class]]         |     10%    | lecture: Stack template class, inheritance and polymorphism    |
 | [[Merge Sort]]          |     10%    | lecture: Quick Sort                                            |
 | [[Template Merge Sort]] |     10%    | lecture: template Quick Sort                                   |
 | [[Linked list]]         |     15%    | lecture: binary search tree                                    |
