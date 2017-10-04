@@ -8,7 +8,7 @@ Lab:              Monday 7:30 - 9:20 PM, JB 359
 Website:          https://github.com/csusbdt/202-2017-fall/wiki
 Instructor:       Dr. David Turner
 Email:            "David Turner" <dturner@csusb.edu>
-Office hours:     Monday and Wednesday, 2:00 - 4:00
+Office hours:     Monday and Wednesday, 2:00 - 4:00, JB 340
 Final Exam:       Wednesday, 6:00 - 7:50 PM, HP 125
 ~~~
 
