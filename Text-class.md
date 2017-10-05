@@ -11,16 +11,16 @@ Use the following two resources to understand the contents of the file with exte
 * [File format documentation for Anglecode font files](http://www.angelcode.com/products/bmfont/doc/file_format.html)
 * [Table of ASCII codes](http://www.asciichars.com/_site_media/ascii/ascii-chars-landscape.pdf)
 
-Your program needs to read in the image data and the metadata and use this information to render text in a video that you generate.  The text should be in a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion) font with [kerning](https://en.wikipedia.org/wiki/Kerning).
+Your program should generate a video that displays the clock time into the video.
+To do this, the program needs to read data from two files (1) An image that contains the glyphs to be rendered, and (2) the metadata needed to extract the glyphs from the image and typeset into text. The text should be in a [proportional font](https://en.wikipedia.org/wiki/Typeface#Proportion) font with [kerning](https://en.wikipedia.org/wiki/Kerning).
 
 __Requirements:__
 
 * The code satisfies the course readability criteria. (See [[Syllabus]].)
-* The resulting program generates a video that includes text.
-* The test environment includes a proportional font with kerning data.
+* The resulting program generates a video that displays the clock time into the video.
 * The program renders the text in a proportional font.
 * The program applies kerning to adjust character positions.
-* The code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Glyph, etc.)
+* The code follows an object-oriented design; makes use of various classes to implement functionality (Image, Font, Text, Glyph, etc.)
 * Project files are in a GitHub repository.
 * The repository contains no derived files such as _a.out_ or
 other unnecessary files such as _.DS_Store_.
