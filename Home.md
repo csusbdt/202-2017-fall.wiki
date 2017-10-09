@@ -17,8 +17,8 @@
 |-------------------------|------------|----------|----------------------------------------------------------------|
 | [[IntArray class]]      |     10%    | Oct 9    | lecture: Git, pointers, IntStack class                         |
 | [[Array class]]         |     10%    | Oct 11   | lecture: Stack template class, inheritance and polymorphism    |
-| [[Merge Sort]]          |     10%    |          | lecture: Quick Sort                                            |
-| [[Template Merge Sort]] |     10%    |          | lecture: template Quick Sort                                   |
+| [[Merge Sort]]          |     10%    | Oct 16   | lecture: Quick Sort                                            |
+| [[Template Merge Sort]] |     10%    | Oct 16   | lecture: template Quick Sort                                   |
 | [[Linked list]]         |     15%    |          | lecture: binary search tree                                    |
 | [[Web page generation]] |     10%    |          | lecture: popen                                                 |
 | [[Video generation]]    |     10%    |          | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
