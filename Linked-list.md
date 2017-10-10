@@ -51,8 +51,8 @@ For the ListIterator class, you should implement the following functions.
 The increment and decrement functions of the ListIterator class should have the following signatures.
 
 ~~~
-ListIterator & operator++()
-ListIterator & operator--()
+ListIterator operator++()
+ListIterator operator--()
 ~~~
 
 The dereference operator should have the  with the following signature.
