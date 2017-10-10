@@ -7,6 +7,10 @@ Here is the function signature:
 void mergesort(int a[], int n)
 ~~~
 
+Here is some incomplete code to work from that I presented in lecture:
+
+* [incomplete code for merge sort assignment](https://github.com/csusbdt/202-2017-fall/blob/master/mergesort/main.cpp)
+
 __Requirements:__
 
 * The code satisfies the course readability criteria. (See [[Syllabus]].)
