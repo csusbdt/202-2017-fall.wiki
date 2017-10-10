@@ -35,7 +35,7 @@ For the erase function, you don't need to erase a range, just erase a single lin
 So you erase function would have the following signature:
 
 ~~~
-Iterator List::erase(ListIterator it)
+ListIterator List::erase(ListIterator it)
 ~~~
 
 The erase function returns an iterator that points to the link that came before the deleted link.
