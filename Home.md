@@ -24,4 +24,4 @@
 | [[Web page generation]] |     10%    |          | lecture: [exercises 7 and 8 of CSE 201 Lab 5](https://github.com/csusbdt/201-2017-fall/wiki/Lab-5) |
 | [[Video generation]]    |     10%    |          | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
 | [[Image loading]]       |     10%    |          | lecture: Image class with SDL, inheritance and polymorphism    |
-| [[Text class]]          |     15%    |          |                                                                |
+| [[Text class]]          |     15%    | Dec 6    |                                                                |
