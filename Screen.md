@@ -1,5 +1,7 @@
 ## Unix Screen Utility
 
+__Installation__
+
 Because I like to use the Unix screen utility when I work, I installed it with the following command.
 
     sudo apt-get install screen
@@ -17,6 +19,7 @@ Note the use of the redirection operator to channel the output of the echo comma
 
     echo "startup_message off" > ~/.screenrc
 
+__Common Commands__
 
 Here are the screen commands I use:
 
