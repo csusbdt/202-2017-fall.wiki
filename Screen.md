@@ -31,4 +31,4 @@ CTR-A <br> C   | Create a screen instance.
 CTR-A spacebar | Switch to next screen instance.
 screen -d      | Detach a screen session.
 screen -r      | Resume a detached screen session.
-screen -dr     | Detach and resume a screen session. This is needed in case you didn't exit a screen session cleanly.
+screen&nbsp;-dr     | Detach and resume a screen session. This is needed in case you didn't exit a screen session cleanly.
