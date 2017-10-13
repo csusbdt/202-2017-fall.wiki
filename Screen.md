@@ -4,6 +4,10 @@ Because I like to use the Unix screen utility when I work, I installed it with t
 
     sudo apt-get install screen
 
+If this doesn't work, you might need to update apt-get as follows and then try again.
+
+    sudo apt-get update
+
 Then I created _~/.screenrc_ with the following contents to skip screen's intro message.
 
     startup_message off
