@@ -12,6 +12,12 @@ Then I created _~/.screenrc_ with the following contents to skip screen's intro 
 
     startup_message off
 
+You can create _~/.screenrc_ with a text editor or you can create it with the following command.
+Note the use of the redirection operator to channel the output of the echo command into a file.
+
+    echo "startup_message off" > ~/.screenrc
+
+
 Here are the screen commands I use:
 
 command        | description
