@@ -4,7 +4,7 @@ Your implementation should include the following three classes:
 
 * List
 * Link
-* ListIterator
+* Iterator
 
 The C++ standard library already contains a doubly linked list that is implemented as a template class.
 Normally, you would just use the built-in list class.
@@ -35,24 +35,24 @@ For the erase function, you don't need to erase a range, just erase a single lin
 So you erase function would have the following signature:
 
 ~~~
-ListIterator List::erase(ListIterator it)
+Iterator List::erase(Iterator it)
 ~~~
 
 The erase function returns an iterator that points to the link that came before the deleted link.
 If the resulting list is empty, then erase returns an end iterator.
 
-For the ListIterator class, you should implement the following functions.
+For the Iterator class, you should implement the following functions.
 
 * constructor
 * prefix increment operator
 * prefix decrement operator
 * dereference operator
 
-The increment and decrement functions of the ListIterator class should have the following signatures.
+The increment and decrement functions of the Iterator class should have the following signatures.
 
 ~~~
-ListIterator operator++()
-ListIterator operator--()
+Iterator operator++()
+Iterator operator--()
 ~~~
 
 The dereference operator should have the  with the following signature.
@@ -75,7 +75,7 @@ __Requirements:__
 * The program runs correctly for all possible cases.
 * The project includes automated test code for typical cases.
 * The project includes automated test code for boundary cases.
-* The code is organized into List, Link and ListIterator classes.
+* The code is organized into List, Link and Iterator classes.
 * The code includes implementations of the functions given above.
 * The test code tests every function.
 * Project files are in a GitHub repository.
