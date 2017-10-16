@@ -20,8 +20,8 @@
 | [[Array class]]         |     10%    | Oct 11   | lecture: Stack template class, inheritance and polymorphism    |
 | [[Merge Sort]]          |     10%    | Oct 16   | lecture: Quick Sort                                            |
 | [[Template Merge Sort]] |     10%    | Oct 16   | lecture: template Quick Sort                                   |
-| [[Linked list]]         |     15%    |          | lecture: binary search tree                                    |
-| [[Web page generation]] |     10%    |          | lecture: [exercises 7 and 8 of CSE 201 Lab 5](https://github.com/csusbdt/201-2017-fall/wiki/Lab-5) |
-| [[Video generation]]    |     10%    |          | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
-| [[Image loading]]       |     10%    |          | lecture: Image class with SDL, inheritance and polymorphism    |
+| [[Linked list]]         |     15%    | Oct 23   | lecture: binary search tree                                    |
+| [[Web page generation]] |     10%    | Oct 30   | lecture: [exercises 7 and 8 of CSE 201 Lab 5](https://github.com/csusbdt/201-2017-fall/wiki/Lab-5) |
+| [[Video generation]]    |     10%    | Nov 6    | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
+| [[Image loading]]       |     10%    | Nov 13   | lecture: Image class with SDL, inheritance and polymorphism    |
 | [[Text class]]          |     15%    | Dec 6    |                                                                |
