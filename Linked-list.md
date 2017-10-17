@@ -51,8 +51,8 @@ For the Iterator class, you should implement the following functions.
 The increment and decrement functions of the Iterator class should have the following signatures.
 
 ~~~
-Iterator operator++()
-Iterator operator--()
+void operator++()
+void operator--()
 ~~~
 
 The dereference operator should have the  with the following signature.
