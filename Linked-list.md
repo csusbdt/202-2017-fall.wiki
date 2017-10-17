@@ -45,14 +45,12 @@ For the Iterator class, you should implement the following functions.
 
 * constructor
 * prefix increment operator
-* prefix decrement operator
 * dereference operator
 
-The increment and decrement functions of the Iterator class should have the following signatures.
+The increment function of the Iterator class should have the following signature.
 
 ~~~
 void operator++()
-void operator--()
 ~~~
 
 The dereference operator should have the  with the following signature.
