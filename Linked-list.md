@@ -1,4 +1,4 @@
-__Problem:__ Implement a doubly linked list of _int_ using an object-oriented approach.
+__Problem:__ Implement a singly linked list of _int_ using an object-oriented approach.
 
 Your implementation should include the following three classes:
 
