@@ -11,6 +11,7 @@
 * [[Vi]]
 * Extra optional reading: [Static and Dynamic Libraries](https://pewpewthespells.com/blog/static_and_dynamic_libraries.html)
 * [Grades](https://docs.google.com/spreadsheets/d/e/2PACX-1vQYpX273m-wbYQrpormIqx44zMVt65acGE30qYA3jMIy-LfJqXVxNmFxWXulGBPfutsCN6f0W6rj3TL/pubhtml?gid=414291734&single=true) (Ask me for your 2-digit code to identify your assignment scores.)
+* [[SDL]]
 
 ## Problems
 
