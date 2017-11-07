@@ -7,7 +7,9 @@ To solve this problem, I used the following from the C++ standard library.
 * popen
 * fopen
 
-Use an object-oriented design.  Develop an Image class that can be used to load image data from the file system and render into video frames.
+Use an object-oriented design.  Develop an Image class that can be used to load image data from the file system and render into video frames.  Also develop a Rectangle class similar to the previous assignment.
+Define an Object class with pure virtual functions from which the Image and Rectangle classes inherit.
+In your simulation loop, call the update and draw functions of each object.
 
 __Requirements:__
 
