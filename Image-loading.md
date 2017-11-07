@@ -8,8 +8,9 @@ To solve this problem, I used the following from the C++ standard library.
 * fopen
 
 Use an object-oriented design.  Develop an Image class that can be used to load image data from the file system and render into video frames.  Also develop a Rectangle class similar to the previous assignment.
-Define an Object class with pure virtual functions from which the Image and Rectangle classes inherit.
-In your simulation loop, call the update and draw functions of each object.
+Define an Object class from which the Image and Rectangle classes inherit.
+Define a draw function in the object class and in your simulation loop 
+call the draw function of the objects so they can draw themselves into the frame.
 
 __Requirements:__
 
@@ -17,6 +18,8 @@ __Requirements:__
 * The resulting program generates a video of an image moving across screen.
 * The code follows an object-oriented design.
 * The code relies on an Image class to load and render the moving image.
+* The code uses the Rectangle class to render one or more rectangles.
+* The code defines an Object class that is the parent class of both the Image and Rectangle classes.
 * Project files are in a GitHub repository.
 * The repository contains no derived files such as _a.out_ or
 other unnecessary files such as _.DS_Store_.
