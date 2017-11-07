@@ -23,5 +23,7 @@
 | [[Linked list]]         |     15%    | Oct 23   | lecture: binary search tree                                    |
 | ~[[Web page generation]]~ |     ~10%~    | ~Oct 30~   | OMIT THIS ASSIGNMENT                                     |
 | [[Video generation]]    |     10%    | Nov 6    | lecture: ffmpeg, gen_video_1, Rectangle class with SDL         |
-| [[Image loading]]       |     10%    | Nov 13   | lecture: Image class with SDL, inheritance and polymorphism    |
+| [[Image loading]]       |      5%    | Nov 13   | lecture: Image class with SDL, inheritance and polymorphism    |
+| [[Inheritance]]         |      5%    | Nov 20   | lecture: sdl_3                                                 |
 | [[Text class]]          |     15%    | Dec 6    |                                                                |
+
