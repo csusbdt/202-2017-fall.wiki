@@ -8,6 +8,13 @@ and write the raw pixel data into its standard output stream.
 ffmpeg -i input.png -f rawvideo -pix_fmt rgb24 -
 ~~~
 
+If you also want to resize the video, use `-vf scale=100x50`.  Replace 100 with the desired width and
+50 with the desired height.  Here is an example:
+
+~~~
+ffmpeg -i input.png -f rawvideo -pix_fmt rgb24 -vf scale=100x50 -
+~~~
+
 Use an object-oriented design.  Develop an Image class that loads image data from the file system and renders into video frames.  
 
 __Requirements:__
